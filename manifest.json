@@ -1,1 +1,20 @@
-{"name":"Target Trading Automation","short_name":"Target Trade","description":"Bilingual paper trading and risk dashboard","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#eaf7f1","theme_color":"#0f766e","lang":"en","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Turab Al-Dhahab Automation",
+  "short_name": "Turab Dhahab",
+  "description": "Trading dashboard v1.7.1 with restored detailed trade history and refined controls",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e7faed",
+  "theme_color": "#064b37",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
