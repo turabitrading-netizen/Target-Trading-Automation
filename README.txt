@@ -1,13 +1,12 @@
-Turab Al-Dhahab Automation — Update v1.7.1
+Turab Al-Dhahab Automation v1.7.2
 
-Changes:
-- Restored the Order History Status / Details area with target progress, best favorable price, worst adverse price, SL trigger, actual exit, slippage, initial/final SL, strategy and exit reason.
-- New closed trades now record best/worst price, SL trigger, actual exit and slippage.
-- CSV export includes the same detailed fields.
-- Refined voice checkbox and risk/strategy radio controls to rounded dark-green controls.
-- Kept active-position Edit SL/TG and Save Changes dialog, with improved mobile layout.
-- Preserved the existing localStorage keys and existing order history; no migration clears stored records.
-- Live Trading remains locked. Other menu items remain Coming Soon.
+Updates:
+- Risk Calculation labels switch between Total Loss/Total Profit and Share Price when changing modes. Values are converted using entry price, quantity and trade side.
+- Active Position SL/Target editing validates values against the current market price and saves the changes to local storage. The target stage is synchronized with the current price.
+- CSV export uses UTF-8 BOM and CRLF row endings for improved spreadsheet compatibility.
 
 Important:
-Historical fields that were never saved by an earlier build cannot be reconstructed retroactively. Existing stored values are displayed where available; new trades capture the full details.
+- Live Trading remains locked.
+- Paper Trading requires a verified secure backend and broker feed.
+- Existing local trading history is not cleared by this update.
+- CSV is a plain-text format and does not store spreadsheet cell borders or column widths; use spreadsheet gridlines or apply formatting after opening.

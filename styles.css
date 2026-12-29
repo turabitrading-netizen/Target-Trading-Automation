@@ -33,3 +33,5 @@
 #editDialog .modal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 #editDialog input{min-height:42px}
 @media(max-width:420px){#editDialog .modal-grid{grid-template-columns:1fr}}
+
+.export-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.export-actions button{white-space:nowrap}@media(max-width:420px){.export-actions{width:100%}.export-actions button{flex:1}}
